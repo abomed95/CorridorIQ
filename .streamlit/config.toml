@@ -1,0 +1,12 @@
+# Thème CorridorIQ - B2B SaaS Premium
+# Remplace le CSS ".main { background-color }" qui ne fonctionne plus
+# de façon fiable dans les versions récentes de Streamlit.
+[theme]
+primaryColor = "#1a73e8"
+backgroundColor = "#f8f9fa"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#212529"
+font = "sans serif"
+
+[server]
+headless = true

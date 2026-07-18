@@ -1,0 +1,2 @@
+# Dépendances de développement (tests). L'app elle-même : requirements.txt
+pytest>=8
